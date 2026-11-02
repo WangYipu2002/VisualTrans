@@ -16,7 +16,7 @@ VisualTrans is the first comprehensive benchmark specifically designed for Visua
 **Key Features:**
 - 🎯 **12 manipulation tasks** covering diverse real-world scenarios
 - 🧠 **3 reasoning dimensions**: Spatial, Procedural, and Quantitative
-- 📊 **472 high-quality QA pairs** in multiple formats
+- 📊 **497 high-quality QA pairs** in multiple formats
 - 🔄 **End-to-end pipeline** from data processing to evaluation
 
 
